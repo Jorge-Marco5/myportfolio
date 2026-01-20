@@ -1,0 +1,33 @@
+[{
+    "name": "Luminary",
+    "description": "Luminary es una herramienta que permite editar archivos markdown locales sin necesidad de un subida a internet, usando la File System API. Permite exportar a HTML y PDF, y gestionar carpetas de proyectos.",
+    "technologies": ["Markdown", "ReactJS", "Tailwind CSS", "Supabase"],
+    "github": "https://github.com/Jorge-Marco5/luminary-md.git",
+    "url": "https://luminary-md.vercel.app/",
+    "image": "luminary-md.png"
+},
+{
+    "name": "AstralNotes",
+    "description": "AstralNotes es una herramienta que permite registrar notas, ideas, gestión de tareas, creación y publicación de blogs. Todo usando Lenguaje Markdown para uan escritura rápida y eficiente.",
+    "technologies": ["Markdown", "ReactJS", "Tailwind CSS", "Supabase"],
+    "github": "https://github.com/Jorge-Marco5/astralnotes.git",
+    "url": "https://astralnotes.vercel.app/",
+    "image": "astralnotes.png"
+},
+{
+    "name": "OffPort",
+    "description": "OffPort es una CLI en Python para el escaneo y gestión de puertos de red. Permite visualizar niveles de riesgo, finalizar procesos y obtener análisis detallados mediante IA sobre la seguridad y uso de cada puerto.",
+    "technologies": ["Python", "tabulate", "IA", "markdown"],
+    "github": "https://github.com/Jorge-Marco5/offport.git",
+    "url": "https://github.com/Jorge-Marco5/offport/#readme",
+    "image": "offport.png"
+},
+{
+    "name": "SIDOTE",
+    "description": "SIDOTE es un sistema de gestión documental y control de versiones para escritorio. Permite el almacenamiento local, versionado de archivos, autenticación segura y encriptación de información sensible.",
+    "technologies": ["JavaFX", "Git", "JavaMail", "Maven"],
+    "github": "https://github.com/Jorge-Marco5/sidote.git",
+    "url": "https://github.com/Jorge-Marco5/sidote.git",
+    "image": "SIDOTE.png"
+}
+]
